@@ -1,0 +1,31 @@
+name: 报告软件问题
+description: 启动、录音、续考、恢复或卸载异常
+title: '[报告软件问题] '
+body:
+- type: markdown
+  attributes:
+    value: 这是公开讨论。请勿上传录音、试卷原文、备份、个人路径或任何敏感信息。
+- type: textarea
+  id: item0
+  attributes:
+    label: Windows 与四拍版本
+  validations:
+    required: true
+- type: textarea
+  id: item1
+  attributes:
+    label: 如何重现
+  validations:
+    required: true
+- type: textarea
+  id: item2
+  attributes:
+    label: 期望看到什么
+  validations:
+    required: true
+- type: textarea
+  id: item3
+  attributes:
+    label: 实际发生了什么
+  validations:
+    required: true

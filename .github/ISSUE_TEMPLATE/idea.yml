@@ -1,0 +1,25 @@
+name: 提出改进建议
+description: 告诉我们哪一步可以更方便
+title: '[提出改进建议] '
+body:
+- type: markdown
+  attributes:
+    value: 这是公开讨论。请勿上传录音、试卷原文、备份、个人路径或任何敏感信息。
+- type: textarea
+  id: item0
+  attributes:
+    label: 使用场景
+  validations:
+    required: true
+- type: textarea
+  id: item1
+  attributes:
+    label: 遇到的困难
+  validations:
+    required: true
+- type: textarea
+  id: item2
+  attributes:
+    label: 希望怎样改进
+  validations:
+    required: true

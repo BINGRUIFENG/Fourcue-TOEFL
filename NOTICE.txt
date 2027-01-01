@@ -1,0 +1,66 @@
+﻿四拍 Fourcue V3.0.0
+Created by BINGRUI FENG
+Developed with ChatGPT
+
+本程序免费供个人练习使用。自有程序保留权利。第三方组件、题文、音频与开放内容按各自许可适用，不受自有程序限制。软件与 ETS 无隶属关系，分数仅供参考。TOEFL® 为 ETS 的注册商标。
+
+01–05 © 2026 Fluova contributors, https://github.com/emrecpn/fluova
+源版本 693d42add036d5e6903e3089c99d948a0c832503。内容与本版相应改编题文按 CC BY-SA 4.0 共享，含本地编排、分流、字段转换与题目校订。合成语音使用 Kokoro。原声明见 resources/community/LICENSE.md，修订记录见 resources/i2-edits.json。
+https://creativecommons.org/licenses/by-sa/4.0/
+
+06–12 © 2026 Suprasidh
+https://github.com/suprxsidh/toefl-ibt-2026-practice/tree/924e2f09cdee62f34f7c29fec122ea7f5578c743
+本地重新编排和修订，配音使用 Kokoro 合成。
+13–17 © 2026 Jie-Ying Lee
+https://github.com/jayin92/toefl-prep-tool/tree/f63fc06831f9eb38b6c2a29b1c10e4d73d23f1da
+使用生成题组，重新组卷和修订。源音频标注 Gemini TTS，部分经过拼接。下列 MIT 声明来自题源仓库的许可信息，不代表另行授予第三方声音权利。
+组件信息见第三方许可说明.txt、licenses 与 runtime。
+
+01–05 的开放改编题文与适用衍生内容按 CC BY-SA 4.0 共享。见 resources/community、resources/papers/community 及 resources/i2-edits.json。
+模拟卷 01–12 及四拍初体验使用 Kokoro-82M v1.0 本地合成。https://huggingface.co/hexgrad/Kokoro-82M
+13–17 使用源项目的 Gemini 3.1 Flash TTS Preview 成品，225 个原件，10 个双段拼接。设备试听为四拍生成的 3 秒扫频提示音。
+TOEFL® is a registered trademark of ETS. This product is not endorsed or approved by ETS.
+
+MIT License
+Copyright (c) 2026 Suprasidh
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+MIT License
+Copyright (c) 2026 Jie-Ying Lee
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+

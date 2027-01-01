@@ -1,0 +1,25 @@
+name: 反馈试题问题
+description: 题文、音频、答案或分流问题
+title: '[反馈试题问题] '
+body:
+- type: markdown
+  attributes:
+    value: 这是公开讨论。请勿上传录音、试卷原文、备份、个人路径或任何敏感信息。
+- type: textarea
+  id: item0
+  attributes:
+    label: 模拟卷编号、科目和模块
+  validations:
+    required: true
+- type: textarea
+  id: item1
+  attributes:
+    label: 题号及路线（如知道）
+  validations:
+    required: true
+- type: textarea
+  id: item2
+  attributes:
+    label: 问题描述与判断依据
+  validations:
+    required: true
