@@ -118,5 +118,21 @@ TOEFL® is a registered trademark of ETS. Fourcue is independent and is not affi
 
 ---
 
-**BINGRUI FENG & ChatGPT**<br>
-Created by BINGRUI FENG · Developed with ChatGPT
+## Contributors
+
+<table>
+<tr>
+<td align="center" valign="top" width="50%">
+<a href="https://github.com/BINGRUIFENG"><img src="https://avatars.githubusercontent.com/u/340590100?v=4" width="88" height="88" alt="BINGRUI FENG"><br><strong>BINGRUI FENG</strong></a><br>
+<strong>Founder & Product Lead</strong><br>
+Product vision, requirements, acceptance testing and project management
+</td>
+<td align="center" valign="top" width="50%">
+<a href="https://chatgpt.com/"><img src="assets/ai-avatar.svg" width="88" height="88" alt="ChatGPT"><br><strong>ChatGPT</strong></a><br>
+<strong>AI Development Partner</strong><br>
+AI assistance with architecture, coding, visual design and testing
+</td>
+</tr>
+</table>
+
+Fourcue is an independent project built with AI assistance. OpenAI does not sponsor or endorse it.
